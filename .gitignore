@@ -1,0 +1,16 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.python-version
+
+# ctrlX PLC Engineering — regenerated build artefacts
+*.precompilecache
+*.compileinfo
+*.bootinfo
+*.bootinfo_guids
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

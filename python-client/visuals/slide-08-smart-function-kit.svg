@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<rect width="1600" height="900" fill="#ffffff"/>
+<text x="80" y="90" font-size="46" style="font-family:Arial,Helvetica,sans-serif;font-weight:700;fill:#111827">Smart Function Kit Pressing</text>
+<rect x="300" y="180" width="260" height="420" rx="14" fill="#e5e7eb" stroke="#9ca3af"/>
+<rect x="390" y="240" width="80" height="260" fill="#9ca3af"/>
+<rect x="350" y="520" width="160" height="50" fill="#6b7280"/>
+<rect x="600" y="260" width="400" height="210" rx="20" fill="#dbeafe" stroke="#60a5fa"/>
+<text x="800" y="340" text-anchor="middle" font-size="34" style="font-family:Arial,Helvetica,sans-serif;font-weight:700;fill:#111827">Open &amp; monitorable</text>
+<text x="800" y="390" text-anchor="middle" font-size="24" style="font-family:Arial,Helvetica,sans-serif;fill:#374151">tablet / HMI / API cue</text>
+<rect x="1080" y="260" width="250" height="210" rx="20" fill="#fee2e2" stroke="#f87171"/>
+<text x="1205" y="350" text-anchor="middle" font-size="52" style="font-family:Arial,Helvetica,sans-serif;font-weight:700;fill:#111827">70 kN</text>
+<text x="1205" y="395" text-anchor="middle" font-size="24" style="font-family:Arial,Helvetica,sans-serif;fill:#374151">force cue</text>
+</svg>

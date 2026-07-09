@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<rect width="1600" height="900" fill="#ffffff"/>
+<rect x="60" y="70" width="1480" height="760" rx="24" fill="#f0fdf4" stroke="#bbf7d0"/>
+<text x="100" y="160" font-size="52" style="font-family:Arial,Helvetica,sans-serif;font-weight:700;fill:#111827">Precision Greenhouse Irrigation</text>
+<text x="100" y="220" font-size="26" style="font-family:Arial,Helvetica,sans-serif;fill:#374151">Automation • Motion control • Sensor-driven watering</text>
+<rect x="120" y="300" width="1240" height="420" rx="12" fill="#dcfce7" stroke="#86efac" stroke-width="4"/>
+<line x1="220" y1="340" x2="220" y2="680" stroke="#65a30d" stroke-width="8"/>
+<line x1="380" y1="340" x2="380" y2="680" stroke="#65a30d" stroke-width="8"/>
+<line x1="540" y1="340" x2="540" y2="680" stroke="#65a30d" stroke-width="8"/>
+<line x1="700" y1="340" x2="700" y2="680" stroke="#65a30d" stroke-width="8"/>
+<line x1="860" y1="340" x2="860" y2="680" stroke="#65a30d" stroke-width="8"/>
+<line x1="1020" y1="340" x2="1020" y2="680" stroke="#65a30d" stroke-width="8"/>
+<line x1="1180" y1="340" x2="1180" y2="680" stroke="#65a30d" stroke-width="8"/>
+<rect x="150" y="280" width="1180" height="28" rx="8" fill="#334155"/>
+<rect x="690" y="262" width="100" height="64" rx="8" fill="#0f766e"/>
+<line x1="740" y1="326" x2="740" y2="420" stroke="#0f766e" stroke-width="8"/>
+<circle cx="740" cy="438" r="14" fill="#1d4ed8"/>
+<path d="M70 770 C250 730, 420 730, 600 770 S950 810, 1200 760 S1380 730, 1530 770" fill="none" stroke="#93c5fd" stroke-width="10" stroke-linecap="round"/>
+</svg>

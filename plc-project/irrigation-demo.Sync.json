@@ -1,0 +1,43 @@
+{
+  "IsSynced": false,
+  "SyncMode": 0,
+  "InSyncWithRuntime": false,
+  "ApplicationType": "plc",
+  "Configuration": null,
+  "Solution": null,
+  "ControllerGuid": "00000000-0000-0000-0000-000000000000",
+  "LastChange": 639110929699389817,
+  "MachineName": "SLATERSURFACEPR",
+  "UserName": "gavin",
+  "ProjectCompleteFilename": "C:\\Users\\gavin\\OneDrive\\Documents\\My ctrlX\\irrigation-demo.project",
+  "CompilerVersion": {
+    "Major": 0,
+    "Minor": 0,
+    "Build": 0,
+    "Revision": 0,
+    "MajorRevision": 0,
+    "MinorRevision": 0
+  },
+  "OwnVersion": {
+    "Major": 1,
+    "Minor": 1,
+    "Build": 0,
+    "Revision": 0,
+    "MajorRevision": 0,
+    "MinorRevision": 0
+  },
+  "SyncModeSave": false,
+  "SyncModeDownload": false,
+  "SyncModeAsk": false,
+  "UserMetaData": {
+    "SLATERSURFACEPR:gavin": {
+      "MachineName": "SLATERSURFACEPR",
+      "UserName": "gavin",
+      "ProjectCompleteFilename": "C:\\Users\\gavin\\OneDrive\\Documents\\My ctrlX\\irrigation-demo.project"
+    }
+  },
+  "SyncDescription": false,
+  "DeviceId": null,
+  "DeviceVersion": null,
+  "UseIoHierachy": false
+}
