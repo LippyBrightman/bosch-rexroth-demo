@@ -1,13 +1,9 @@
 # Bosch Rexroth — Irrigation Rig Demo (ctrlX)
 
-The working technical demo Zach Slater built for his Bosch Rexroth placement interview
-(9 April 2026, Cirencester). It takes the closed feedback loop from his home
+The working technical demo I built for my Bosch Rexroth placement interview
+(9 April 2026, Cirencester). It takes the closed feedback loop from my home
 plant-waterer (soil-moisture sensor → pump → stop at saturation) and rebuilds it on
 Bosch Rexroth's **ctrlX** automation stack as a virtual dual-axis irrigation gantry.
-
-This repo is the recovered source, pulled off the Surface Pro (`SlaterSurfacePro`) on
-9 July 2026 where it lived under `C:\Users\gavin\OneDrive\Documents\`. It is the code
-Bosch asked Zach to "revive" at the start of his placement year.
 
 ## Architecture
 
@@ -46,12 +42,3 @@ Python client  ──HTTPS/REST──▶  ctrlX Data Layer  ──▶  PLC (Moti
    ```
    Edit `BASE_URL` / `USERNAME` / `PASSWORD` at the top of the script if the CORE isn't
    on the default `192.168.1.1` with the default `boschrexroth`/`boschrexroth` login.
-
-## Provenance / notes
-
-- Recovered from `SlaterSurfacePro` OneDrive on 2026-07-09; also present in Gavin's iCloud
-  Obsidian vault as `Rexroth Plan.md`.
-- The original in-place git repo (in the Surface's `Bosch Rexroth` folder) was **not**
-  carried over — this is a fresh repo. History, if ever needed, remains on the Surface.
-- The presentation deck also exists as a React/Next.js case study at
-  `../website` (repo `LippyBrightman/BoschRexroth`, live at zachslater.com).
