@@ -29,9 +29,6 @@ Python client  ──HTTPS/REST──▶  ctrlX Data Layer  ──▶  PLC (Moti
 ## Reviving the demo
 
 1. **Run ctrlX CORE Virtual.** Install from the ctrlX Works / PLC Engineering installers
-   (they were in `C:\Users\gavin\Downloads\` on the Surface: `ctrlx-works-1.12.12`,
-   `ctrlx-plc-engineering-2.6.9`) or download fresh from Bosch Rexroth. Note its IP
-   (default `192.168.1.1`).
 2. **Load the PLC project.** Open `plc-project/irrigation-demo-2.project` in ctrlX PLC
    Engineering, download it to the CORE, and run it. This publishes the `MotionProg`
    symbols to the Data Layer.
